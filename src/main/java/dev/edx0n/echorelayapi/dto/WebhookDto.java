@@ -1,0 +1,1 @@
+package dev.edx0n.echorelayapi.dto; import jakarta.validation.constraints.NotBlank; public record WebhookDto(@NotBlank String url, @NotBlank String secret) {}

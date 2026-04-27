@@ -1,0 +1,1 @@
+package dev.edx0n.echorelayapi.model; public record Webhook(String id, String url, String secret, String status) {}
